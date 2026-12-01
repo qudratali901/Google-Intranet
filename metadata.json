@@ -1,0 +1,6 @@
+{
+  "name": "VetOps Intranet — Case Board & Inbox",
+  "description": "Internal Google Workspace intranet featuring a 7-stage shared veterinary case board synced with Google Sheets, Next Follow-up daily reminders, vets@ review notifications, and Gmail shared inbox case linking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
